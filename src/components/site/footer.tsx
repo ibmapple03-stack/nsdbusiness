@@ -64,6 +64,10 @@ export async function SiteFooter() {
           </nav>
         </div>
       </div>
+
+      <div className="border-t border-white/10">
+        <p className="container-page py-4 text-center text-xs text-navy-400">Built by NSD Technologies</p>
+      </div>
     </footer>
   );
 }
